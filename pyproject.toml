@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dog-comic-carousel-generator"
+version = "0.1.0"
+description = "犬漫画カルーセル台本ジェネレーター"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+dogcomic = "dogcomic.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
